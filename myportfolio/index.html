@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bansi Dashani | Full Stack Developer</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/11.0.8/framer-motion.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b1120;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .gradient {
+            background: linear-gradient(135deg, #6366f1, #06b6d4);
+        }
+
+        .glow {
+            box-shadow: 0 0 30px rgba(99, 102, 241, .4);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .skill-card:hover {
+            transform: scale(1.05);
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px)
+            }
+
+            50% {
+                transform: translateY(-15px)
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-400">
+                Bansi Dashani
+            </h1>
+
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="hover:text-indigo-400">About</a>
+                <a href="#skills" class="hover:text-indigo-400">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400">Projects</a>
+                <a href="#experience" class="hover:text-indigo-400">Experience</a>
+                <a href="#contact" class="hover:text-indigo-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center pt-24">
+
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+            <div>
+
+                <p class="text-indigo-400 font-semibold mb-3">
+                    Hello, I'm
+                </p>
+
+                <h1 class="text-5xl lg:text-7xl font-extrabold mb-4">
+                    Bansi Dashani
+                </h1>
+
+                <h2 class="text-2xl lg:text-3xl text-cyan-400 font-semibold mb-6">
+                    Full Stack Developer (Trainiee)
+                </h2>
+
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Passionate Full Stack Developer specializing in modern web applications,
+                    responsive user interfaces, REST APIs,
+                    database management, and scalable enterprise solutions using
+                    React.js, JavaScript, Tailwind CSS, and MySQL.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+
+                    <a href="#" class="gradient px-8 py-4 rounded-xl font-semibold glow">
+                        Download Resume
+                    </a>
+
+                    <a href="#contact" class="glass px-8 py-4 rounded-xl font-semibold">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="flex justify-center">
+
+                <div class="relative animate-float">
+
+                    <div class="absolute inset-0 gradient rounded-full blur-3xl opacity-40"></div>
+
+                    <img src="/src/WhatsApp Image 2026-06-13 at 10.01.30 AM.jpeg"
+                        class="w-80 h-80 rounded-full object-cover border-4 border-indigo-500 relative z-10"
+                        alt="Profile" />
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                About Me
+            </h2>
+
+            <div class="glass rounded-3xl p-10">
+
+                <p class="text-gray-300 text-lg leading-relaxed">
+                    Full Stack Developer with experience building responsive and scalable
+                    web applications. Strong expertise in HTML, CSS, JavaScript,
+                    React.js, Tailwind CSS, Git & GitHub, and REST API integration.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-6 mt-10">
+
+                    <div class="glass rounded-2xl p-6 text-center">
+                        <h3 class="text-4xl font-bold text-indigo-400">2+</h3>
+                        <p>Years Experience</p>
+                    </div>
+
+                    <div class="glass rounded-2xl p-6 text-center">
+                        <h3 class="text-4xl font-bold text-cyan-400">15+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+
+                    <div class="glass rounded-2xl p-6 text-center">
+                        <h3 class="text-4xl font-bold text-indigo-400">100%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-24 bg-slate-900">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                Skills
+            </h2>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                <script>
+                    const skills = [
+                        "HTML5",
+                        "CSS3",
+                        "JavaScript",
+                        "Tailwind CSS",
+                        "React JS",
+                        "Git & GitHub",
+                        "REST API",
+                        "Responsive Design",
+                        "DSA"
+                    ];
+                    document.write(
+                        skills.map(skill => `
+<div class="skill-card glass rounded-2xl p-6 text-center transition duration-300">
+<h3 class="font-semibold text-lg">${skill}</h3>
+</div>
+`).join('')
+                    );
+                </script>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                Featured Projects
+            </h2>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+
+                <script>
+
+                    const projects = [
+                        {
+                            title: "Gvin Group Website",
+                            tech: "HTML • CSS • JavaScript",
+                            desc: "Responsive.",
+                            github: "https://github.com/bansidasabi007-netizen/Gvin-website.git",
+                            live: "https://celebrated-frangipane-d26a47.netlify.app/career"
+                        },
+
+                        {
+                            title: "Advocate webpage",
+                            tech: "HTML • CSS • JavaScript",
+                            github: "https://github.com/bansidasabi007-netizen/advocatewebsite1.git",
+                            live: "https://beautiful-marzipan-3f7897.netlify.app/"
+                        },
+
+                        {
+                            title: "Doctor website",
+                            tech: "Javascript • Tailwind CSS ",
+                            github: "https://github.com/bansidasabi007-netizen/Docwebsite1.git",
+                            live: "https://charming-begonia-b4e654.netlify.app/contactus"
+                        },
+
+                        {
+                            title: "Homoeopathy website",
+                            tech: "HTML • Tailwind CSS • JavaScript",
+                            github: "https://github.com/bansidasabi007-netizen/docwebsite2.git",
+                            live: "https://bespoke-kulfi-982641.netlify.app/blog"
+                        },
+
+                        {
+                            title: "Doctor website 2",
+                            tech: "Javascript • Tailwind CSS",
+                            github: "https://github.com/bansidasabi007-netizen/docwebsite3.git",
+                            live: "https://admirable-seahorse-c19d08.netlify.app/contactus"
+                        },
+                        {
+                            title: "Doctor website 3",
+                            tech: "Tailwind CSS  • javascript ",
+                            github: "https://github.com/bansidasabi007-netizen/docweb-4.git",
+                            live: "https://lively-scone-adbc86.netlify.app/"
+                        },
+                        {
+                            title: "Consultant website",
+                            tech: "Tailwind CSS",
+                            github: "https://github.com/bansidasabi007-netizen/advocateweb2.git",
+                            live: "https://jazzy-cat-278895.netlify.app/home"
+                        },
+                        {
+                            title: "Business Software",
+                            tech: "React Js • Tailwind css",
+                            github: "https://github.com/bansidasabi007-netizen/bsuiness.git",
+                            live: "https://billing-software-94bd8.web.app/"
+                        },
+                    ];
+
+                    document.write(
+                        projects.map(project => `
+<div class="project-card glass rounded-3xl overflow-hidden transition duration-300">
+
+<img
+src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6"
+class="h-52 w-full object-cover"
+/>
+
+<div class="p-6">
+
+<h3 class="text-xl font-bold mb-3">
+${project.title}
+</h3>
+
+<p class="text-cyan-400 mb-3">
+${project.tech}
+</p>
+
+<p class="text-gray-400 mb-5">
+${project.desc}
+</p>
+
+<div class="flex gap-3">
+<a href="${project.github}"
+target="_blank"
+class="gradient px-4 py-2 rounded-lg text-sm">
+GitHub
+</a>
+
+<a href="${project.live}"
+target="_blank"
+class="glass px-4 py-2 rounded-lg text-sm">
+Live Demo
+</a>
+</div>
+
+</div>
+
+</div>
+`).join('')
+                    );
+
+                </script>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-24 bg-slate-900">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                Experience
+            </h2>
+
+            <div class="space-y-8">
+
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold text-indigo-400">
+                        Full Stack Developer Internship
+                    </h3>
+                    <p class="text-gray-400 mt-2">
+                        Worked on production-grade Flutter applications,
+                        Firebase integrations and responsive UI development.
+                    </p>
+                </div>
+
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold text-cyan-400">
+                        Freelance Full Stack Developer
+                    </h3>
+                    <p class="text-gray-400 mt-2">
+                        Delivered custom mobile applications and management
+                        systems for clients.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="py-24">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                Education
+            </h2>
+
+            <div class="glass rounded-3xl p-10">
+
+                <h3 class="text-2xl font-bold mb-3">
+                    BCA SEM 3,FULL STACK DEVELOPER TRAINING IN RED AND WHITE SKILL INSTITUTE
+                </h3>
+
+                <!-- <p class="text-gray-400 mb-6">
+                    Bachelor's Degree in Computer Applications
+                </p>
+
+                <h3 class="text-xl font-semibold mb-3">
+                    Certifications
+                </h3>
+
+                <ul class="text-gray-400 space-y-2">
+                    <li>Flutter Development</li>
+                    <li>Firebase Integration</li>
+                    <li>Responsive Web Design</li>
+                    <li>Git & GitHub</li>
+                </ul> -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 bg-slate-900">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="section-title">
+                Contact Me
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-10">
+
+                <div class="glass p-8 rounded-3xl">
+
+                    <h3 class="text-2xl font-semibold mb-6">
+                        Get In Touch
+                    </h3>
+
+                    <div class="space-y-4 text-gray-300">
+
+                        <p>📧bansidasabi007@gmail.com</p>
+                        <p>📱 +91 9723327772</p>
+                        <p>💻 GitHub Profile</p>
+
+                    </div>
+
+                </div>
+
+                <form class="glass p-8 rounded-3xl space-y-4">
+
+                    <input type="text" placeholder="Your Name"
+                        class="w-full bg-slate-800 p-4 rounded-xl outline-none" />
+
+                    <input type="email" placeholder="Your Email"
+                        class="w-full bg-slate-800 p-4 rounded-xl outline-none" />
+
+                    <textarea rows="5" placeholder="Message" class="w-full bg-slate-800 p-4 rounded-xl outline-none">
+</textarea>
+
+                    <button class="gradient w-full py-4 rounded-xl font-semibold">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 py-8">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <p class="text-gray-500">
+                © 2026 Bansi Dashani. All Rights Reserved.
+            </p>
+
+            <div class="flex justify-center gap-6 mt-4">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.animate([
+                        {
+                            opacity: 0,
+                            transform: 'translateY(50px)'
+                        },
+                        {
+                            opacity: 1,
+                            transform: 'translateY(0)'
+                        }
+                    ], {
+                        duration: 800,
+                        fill: 'forwards'
+                    })
+                }
+            })
+        });
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+    </script>
+
+</body>
+
+</html>
+```
